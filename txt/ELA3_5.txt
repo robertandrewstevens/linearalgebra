@@ -1,0 +1,228 @@
+Elementary Linear Algebra
+Third Edition
+
+Howard Anton
+Drexel University
+
+5. Linear Transformations
+
+5.1 Introduction to Linear Transformations
+
+Defintion
+
+Example 1
+
+Example 2
+
+Figure 5.1
+
+Example 3
+
+Example 4
+
+Example 5
+
+Figure 5.2
+
+Example 6
+
+Figure 5.3
+
+Example 7
+
+Figure 5.4
+
+Example 8
+
+Example 9
+
+Example 10
+
+Example 11
+
+Exercise Set 5.1
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+23.
+
+24.
+
+25.
+
+26.
+
+27.
+
+28.
+
+29.
+
+30.
+
+31.
+
+32.
+
+5.2 Properties of Linear Transformations; Kernel and Range
+
+Theorem 1
+
+Definition
+
+Example 12
+
+Example 13
+
+Theorem 2
+
+Example 14
+
+Example 15
+
+Defintion
+
+Example 16
+
+Example 17
+
+Theorem 3 (Dimension Theorem)
+
+Theorem 4
+
+Example 18
+
+Optional:  Proof of Theorem 3
+
+Exercise Set 5.2
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+23.
+
+24.
+
+25.
+
+26.
+
+27.
+
+5.3 Linear Transformations from R^n to R^m; Geometry of Linear Transformations form R^2 to R^2
+
+Example 19
+
+Example 20
+
+Figure 5.5
+
+Example 21
+
+Figure 5.6
+
+Rotation
+
+Reflection
+
+Expansions and Compressions
+
+Figure 5.7
+
+Shears
+
+Figure 5.8
+
+Example 22
+
+
+
+
+5.4 Matrices of Linear Transformations
+
+5.5 Similarity
+ 
+

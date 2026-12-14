@@ -1,0 +1,285 @@
+Learning Docker
+
+https://www.linkedin.com/learning/learning-docker-2/
+
+# Introduction
+
+## Why create containers using Docker?
+
+[Verbal with screen shots of code]
+
+## What you should know
+
+- Exposure to a command line evironment is expected
+
+- Basic networking knowledge will be helpful
+
+- Bash and Linux shell scripting experience will be helpful
+
+## What is Docker?
+
+### What Docker Does
+
+- Carves up a computer into sealed containers that run your code
+
+- Gets the code to and from your computers
+
+- Builds these containers for you
+
+- Is a social platform for you to find and share containers, which are different from virtual machines
+
+### What is a Container?
+
+- A self-contained sealed unit of software
+
+- Contains everything required to run the code
+
+- Includes "batteries" and operating system
+
+- A container includes
+    + Code
+    + Configs
+    + Processes
+    + Networking
+    + Dependencies
+
+- Graphic: Linux Server
+    + Red Hat Linux: Database
+    + Ubuntu Linux: Webserver
+    + SUSE Linux: Redis cache
+
+- Graphic: Docker server program on Linux Server
+    + Red Hat Linux: Database <-> Virtual network 1
+    + Ubuntu Linux: Webserver <-> Virtual network 1 & 2
+    + SUSE Linux: Redis cache <-> Virtual network 2
+
+### About Docker
+
+- A client program named Docker
+
+- A server program that mangages a Linux system
+
+- A program that builds containers from code
+
+- A service that distributes containers
+
+- A company that makes containers
+
+## Using the exercise files
+
+[screenshots / live demo]
+
+$ source [click "reformat.sh" and drag-and-drop file and press Enter]
+$ echo $FORMAT
+
+## Chapter Quiz
+
+
+# 1. Installing Docker
+Setting up Docker
+1m 39s
+Docker Desktop
+45s
+Install Docker on Mac
+3m 45s
+Install Docker on Windows
+3m 28s
+Install Docker on Linux
+5m 55s
+Chapter Quiz
+5 questions
+
+2. Using Docker
+The Docker flow: Images to containers
+7m 16s
+The Docker flow: Containers to images
+6m 22s
+Run processes in containers
+6m 13s
+Manage containers
+4m 50s
+Exposing ports
+10m 58s
+Container networking
+6m 48s
+Legacy linking
+4m 40s
+Images
+4m 3s
+Volumes
+6m 24s
+Docker registries
+3m 50s
+Chapter Quiz
+9 questions
+
+3. Building Docker Images
+What are Dockerfiles?
+4m 34s
+Building Dockerfiles
+9m 21s
+Dockerfile syntax
+5m 43s
+Multi-project Docker files
+5m 44s
+Avoid golden images
+2m 31s
+Chapter Quiz
+5 questions
+
+4. Under the Hood
+Docker the program
+6m 46s
+Networking and namespaces
+7m 54s
+Processes and cgroups
+3m 43s
+Storage
+10m 54s
+Chapter Quiz
+4 questions
+
+5. Orchestration: Building Systems with Docker
+Registries in detail
+5m 46s
+Intro to orchestration
+6m 39s
+Kubernetes in AWS
+4m 36s
+Google Kubernetes Engine
+4m 57s
+Chapter Quiz
+4 questions
+
+Conclusion
+Next steps
+41s
+Learning Docker
+Why create containers using Docker?
+
+Like content
+
+6,388 View 6,388 likers
+
+43,299
+43,299 bookmarks
+
+
+PlayPlay
+
+Skip back 10 secondsSkip back
+
+Skip ahead 10 secondsSkip ahead
+
+PreviousPrevious
+
+NextNext
+Current time 
+0:03
+/
+Duration 
+0:31
+ 
+1x
+
+Playback speedPlayback speed
+Turn closed captions onShow captions
+
+SettingsSettings
+
+Mute
+
+Turn fullscreen onFullscreen
+
+Overview
+
+Q&A
+
+Notebook
+
+Transcript
+Subscribe to LinkedIn Learning
+Get full access to all videos, exercise files, and certificates.
+
+Start my free month
+Buy for my team
+Bahman BarazeshKonstantinos MitsarakisDany Raymond
+Dany and millions of others are on LinkedIn Learning
+INSTRUCTOR
+Arthur Ulfeldt
+Arthur Ulfeldt
+Linux Geek, Futurist, Software Engineer at Yummly
+View on LinkedIn  Follow on LinkedIn
+RELATED TO THIS COURSE
+Learning Groups  
+See all
+Exercise Files  
+See all
+Certificates  
+See all
+Course details
+2h 41m  Beginner  Updated: 10/28/2019
+Docker is the next step beyond virtualization. A Docker image contains everything it needs to run, independent of the Linux server on which it lives: a copy of the operating system, a database, code, configuration files, dependencies, and so on. Images can also be packaged and shared with other Docker admins. Arthur Ulfeldt uses Docker to run complex systems with millions of users and hundreds of containers. Here, he shares his knowledge with you. He introduces the basics of Docker, including its containers, Dockerfiles (or base images), and capabilities for networking, data management, infrastructure optimization, and more. Watch and learn how to build your own containers, as well as how to network and link containers.
+Learning objectives
+Installing Docker on Mac, Windows, and Linux
+Understanding the Docker flow
+Running processes in containers
+Managing, networking, and linking containers
+Working with Docker images, volumes, and registries
+Building Dockerfiles
+Managing networking and namespaces with Docker
+Building entire systems with Docker
+Skills covered in this course
+Cloud ComputingCloud DevelopmentDocker Products
+Viewers of this course
+
+Bahman BarazeshKonstantinos MitsarakisDany Raymond
+6,388 members like this course
+  107,516 people watched this course
+What they do
+Technology Manager Software Developer
+Instructor
+Arthur Ulfeldt
+Arthur Ulfeldt
+Linux Geek, Futurist, Software Engineer at Yummly
+View on LinkedIn  Follow on LinkedIn
+Related courses
+Course: DevOps Foundations: Containers1h 16m
+COURSE
+Course
+DevOps Foundations: Containers
+16,697 viewers
+
+Save
+Course: Learning Kubernetes2h 25m
+COURSE
+Course
+FEATURED
+Learning Kubernetes
+99,208 viewers
+
+Save
+Course: Docker Essential Training: 2 Orchestration1h 4m
+COURSE
+Course
+Docker Essential Training: 2 Orchestration
+14,374 viewers
+
+Save
+Course: Docker Essential Training: 1 Installation and Configuration1h 28m
+COURSE
+Course
+POPULAR
+Docker Essential Training: 1 Installation and Configuration
+33,169 viewers
+
+Save
+Course: Kubernetes: Microservices1h 28m
+COURSE
+Course
+POPULAR
+Kubernetes: Microservices
+25,585 viewers
+
+Save
+0 notifications total

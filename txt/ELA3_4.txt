@@ -1,0 +1,797 @@
+Elementary Linear Algebra
+Third Edition
+
+Howard Anton
+Drexel University
+
+4. Vector spaces
+
+4.1 Euclidean n-Space
+
+Definition
+
+Figure 4.1
+
+Definition
+
+Theorem 1
+
+Definition
+
+Example 1
+
+Theorem 2
+
+Example 2
+
+Example 3
+
+Exercise Set 4.1
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+4.2 General Vector Spaces
+
+Definition
+
+Example 4
+
+Example 5
+
+Example 6
+
+Example 7
+
+Example 8
+
+Figure 4.2
+
+Example 9
+
+Figure 4.3
+
+Example 10
+
+Theorem 3
+
+Exercise Set 4.2
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+4.3 Subspaces
+
+Definition
+
+Theorem 4
+
+Example 11
+
+Figure 4.4
+
+Remark
+
+Example 12
+
+Example 13
+
+Example 14
+
+Example 15
+
+Definition
+
+Example 16
+
+Definition
+
+Example 17
+
+Example 18
+
+Example 19
+
+Theorem 5
+
+Notation
+
+Example 20
+
+Figure 4.5
+
+Exercise Set 4.3
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+4.4 Linear Independence
+
+Example 21
+
+Example 22
+
+Example 23
+
+Example 24
+
+Example 25
+
+Figure 4.6
+
+Example 26
+
+Figure 4.7
+
+Theorem 6
+
+Exercise Set 4.4
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+4.5 Basis and Dimension
+
+Definition
+
+Example 27
+
+Example 28
+
+Example 29
+
+Example 30
+
+Example 31
+
+Example 32
+
+Theorem 7
+
+Theorem 8
+
+Example 33
+
+Example 34
+
+Definition
+
+Example 35
+
+Theorem 9
+
+Example 36
+
+Exercise Set 4.5
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+23.
+
+4.6 Row and Column Space of a Matrix; Rank; Applications to Finding Bases
+
+Definition
+
+Example 37
+
+Theorem 10
+
+Theorem 11
+
+Example 38
+
+Example 39
+
+Example 40
+
+Theorem 12
+
+Example 41
+
+Definition
+
+Theorem 13
+
+Theorem 14
+
+OPTIONAL: Proof of Theorem 10
+
+OPTIONAL: Proof of Theorem 12
+
+Exercise Set 4.6
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+4.7 Inner Product Spaces
+
+Definition
+
+Example 42
+
+Example 43
+
+Example 44
+
+Example 45
+
+Example 46
+
+Theorem 15
+
+Example 47
+
+Exercise Set 4.7
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+4.8 Length and Angle in Inner Product Spaces
+
+Definition
+
+Example 48
+
+Example 49
+
+Figure 4.8
+
+Theorem 16
+
+Figure 4.9
+
+Example 50
+
+Example 51
+
+Definition
+
+Example 52
+
+Theorem 17
+
+Figure 4.10
+
+Exercise Set 4.8
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+23.
+
+24.
+
+25.
+
+26.
+
+4.9 Orthonormal Bases; Gram-Schmidt Process
+
+Definition
+
+Example 53
+
+Example 54
+
+Theorem 18
+
+Example 55
+
+Theorem 19
+
+Example 56
+
+Theorem 20
+
+Figure 4.11
+
+Example 57
+
+Theorem 21
+
+Figure 4.12
+
+Example 58
+
+Optional
+
+Theorem 22 (Projection Theorem)
+
+Figure 4.14
+
+Theorem 23
+
+Exercise Set 4.9
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+23.
+
+4.10 Coordinates; Change of Basis
+
+Figure 4.15
+
+Figure 4.16
+
+Theorem 24
+
+Example 59
+
+Example 60
+
+Example 61
+
+Figure 4.17
+
+Example 62
+
+Theorem 25
+
+Chase of Basis Problem
+
+Solution of the Change of Basis Problem
+
+Example 63
+
+Example 64 (Application to Rotation of Coordinate Asxes)
+
+Figure 4.18 (a), (b), (c)
+
+Figure 4.18 (d)
+
+Example 65 (Application to Rotation of Axes in 3-space)
+
+Figure 4.19
+
+Example 66
+
+Theorem 26
+
+Theorem 27
+
+Defintion
+
+Theorem 28
+
+Example 67
+
+Figure 4.20
+
+Figure 4.21
+
+Example 68
+
+Figure 4.22
+
+Optional
+
+Proof of Theorem 26
+
+Exercise Set 4.10
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+
+15.
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+23.
+
+24.
+
+25.
+
+26.
+
+27.
+
+28.
+
+29.
+
+30.
+
+31.
+
+32.
+
+33.
+
+34.
+
+35.
+
+36.
+
+37.
+
+38.
+
+39.
+
+Supplementary Exercises
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
